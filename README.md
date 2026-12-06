@@ -1,7 +1,7 @@
 <!-- Animated header -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B4A,100:0F766E&height=190&section=header&text=Abdullah%20Ahmed%20Abbas&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Analyst%20%7C%20Turning%20Data%20into%20Insights&descAlignY=60&descSize=16" alt="Profile header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:102A43,60:0F766E,100:14B8A6&height=245&section=header&text=Abdullah%20Ahmed%20Abbas&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=DATA%20ANALYST%20%E2%80%A2%20BUSINESS%20INTELLIGENCE%20%E2%80%A2%20DATA%20STORYTELLING&descAlignY=59&descSize=15&animation=fadeIn&stroke=14B8A6&strokeWidth=1" alt="Animated profile header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1400&color=14B8A6&center=true&vCenter=true&width=700&lines=Data+Analysis+%7C+Business+Intelligence;Excel+%7C+Power+BI+%7C+Python+%7C+SQL;Transforming+Data+into+Actionable+Insights;Building+Interactive+Dashboards;Learning%2C+Analyzing%2C+Improving" alt="Typing animation" />
