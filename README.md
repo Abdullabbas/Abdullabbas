@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B4A,100:0F766E&height=190&section=header&text=Abdullah%20Ahmed%20Abbas&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Analyst%20%7C%20Turning%20Data%20into%20Insights&descAlignY=60&descSize=16" alt="Profile header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1400&color=14B8A6&center=true&vCenter=true&width=650&lines=Data+Analysis+%7C+Business+Intelligence;Excel+%7C+Power+BI+%7C+Python+%7C+SQL;Building+clear+reports+and+actionable+insights" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1400&color=14B8A6&center=true&vCenter=true&width=700&lines=Data+Analysis+%7C+Business+Intelligence;Excel+%7C+Power+BI+%7C+Python+%7C+SQL;Transforming+Data+into+Actionable+Insights;Building+Interactive+Dashboards;Learning%2C+Analyzing%2C+Improving" alt="Typing animation" />
 </a>
 
 <p>
@@ -40,6 +40,8 @@ Data Analyst focused on transforming raw data into structured analysis, meaningf
 
 </div>
 
+---
+
 ## Selected Projects
 
 <table>
@@ -59,6 +61,8 @@ Data Analyst focused on transforming raw data into structured analysis, meaningf
 
 **More work:** [Explore all data analysis projects](https://github.com/Abdullabbas/Abdullah_Projects)
 
+---
+
 ## Current Focus
 
 - Developing end-to-end data analysis projects.
@@ -66,16 +70,29 @@ Data Analyst focused on transforming raw data into structured analysis, meaningf
 - Strengthening SQL, DAX, and analytical problem-solving.
 - Improving data storytelling and business reporting.
 
-## GitHub Insights
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullabbas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullabbas&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9" alt="Most used languages" />
+
+<!-- Animated contribution snake: generated automatically every 12 hours -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdullabbas/Abdullabbas/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdullabbas/Abdullabbas/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Abdullabbas/Abdullabbas/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullabbas&bg_color=0D1117&color=C9D1D9&line=14B8A6&point=F0F6FC&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullabbas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullabbas&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9" alt="Most used languages" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Abdullabbas&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC" alt="GitHub contribution streak" />
+
 </div>
 
-<div align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=Abdullabbas&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC" alt="GitHub contribution streak" />
-</div>
+---
 
 ## Let's Connect
 
@@ -89,5 +106,5 @@ Data Analyst focused on transforming raw data into structured analysis, meaningf
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:123B4A,100:0B1220&height=100&section=footer" alt="Footer decoration" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:123B4A,100:0B1220&height=120&section=footer" alt="Animated footer decoration" />
 </div>
