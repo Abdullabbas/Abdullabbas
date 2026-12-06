@@ -94,6 +94,15 @@ Data Analyst focused on transforming raw data into structured analysis, meaningf
 
 ---
 
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullabbas&bg_color=0D1117&color=C9D1D9&line=14B8A6&point=F0F6FC&area=true&hide_border=true" alt="GitHub activity graph" />
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=Abdullabbas&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+</div>
+
 ## Let's Connect
 
 <div align="center">
